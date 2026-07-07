@@ -1,0 +1,4 @@
+interface:
+  display_name: "Issue to Code Workflow"
+  short_description: "Turn issues into approved implementation steps"
+  default_prompt: "Use this skill to move a selected issue through approved planning, technical design, implementation, verification, and handoff."

@@ -1,0 +1,71 @@
+﻿# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Project-local temp helpers
+.tmp-*
+.tmp_pycache/
+
+# Only keep the active app surface in repo workflows
+v1.0/
+prototype/
+vendor/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Backend local env and runtime artifacts
+backend/.env
+backend/sqlite-smoke.txt
+backend/pytest-cache-files-*/
+backend/*.db-journal
+backend/*-wal
+backend/*-shm
+backend/jobmatch-local.db
+backend/jobmatch-runtime.db
+
+# Keep the deployable seeded database in git
+!backend/jobmatch.db
+
+# Frontend / Node
+**/node_modules/
+**/.next/
+**/out/
+**/dist/
+**/build/
+**/build-*/
+**/coverage/
+**/*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Frontend local env and generated verification artifacts
+frontend/.env
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+frontend/match-build/
+frontend/tmp-match-build/
+frontend/verify-build/
+frontend/verify-build-run/
+frontend/tmp-*.tsx
+
+# OMX / repo-local tooling state
+.omx/
+
+# Optional logs
+*.log
+
